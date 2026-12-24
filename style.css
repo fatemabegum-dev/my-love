@@ -198,8 +198,10 @@ body {
 
 
 .heart-right{
-    bottom: -14px;
-    transform: scale(0.48) rotate(10deg);
+    bottom: -22px;
+    bottom:10px;
+    z-index:3;
+    transform: scale(0.48) rotate(-8deg);
 }
 
 .heart-left{
