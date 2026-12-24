@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEW YEAR Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- 1. Passcode Screen -->
+    <section id="screen-passcode" class="screen active split-screen">
+      <div class="left-panel">
+        <div class="decor-layer" id="decor-passcode"></div>
+        <div class="heart-ring-wrap">
+          <div class="heart-ring" id="heart-ring"></div>
+          <svg class="bears-svg hug-anim" viewBox="0 0 260 210">
+            <!-- Mocha (left/back) -->
+            <g class="mocha-body">
+              <circle cx="152" cy="54" r="17" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+              <circle cx="200" cy="54" r="17" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+              <ellipse cx="176" cy="144" rx="40" ry="42" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+              <ellipse cx="176" cy="90" rx="42" ry="37" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+              <!-- Mocha legs -->
+              <ellipse cx="156" cy="184" rx="16" ry="11" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+              <ellipse cx="196" cy="184" rx="16" ry="11" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+              <!-- Mocha arms -->
+              <path d="M142 126 Q116 122 114 138" fill="none" stroke="#d89b28" stroke-width="16" stroke-linecap="round"/>
+              <path d="M142 126 Q116 122 114 138" fill="none" stroke="#262223" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="164" cy="86" r="3.8" fill="#262223"/>
+              <ellipse cx="154" cy="94" rx="6" ry="4" fill="#f3a6b6"/>
+            </g>
+            <!-- Milk (front) -->
+            <g class="milk-body">
+              <circle cx="62" cy="56" r="16" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+              <circle cx="108" cy="56" r="16" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+              <ellipse cx="86" cy="146" rx="39" ry="40" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+              <ellipse cx="86" cy="94" rx="40" ry="36" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+              <!-- Milk legs -->
+              <ellipse cx="68" cy="184" rx="15" ry="10.5" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+              <ellipse cx="106" cy="184" rx="15" ry="10.5" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+              <!-- Milk arms hugging -->
+              <path d="M116 128 Q144 128 148 142" fill="none" stroke="#f4f8fa" stroke-width="16" stroke-linecap="round"/>
+              <path d="M116 128 Q144 128 148 142" fill="none" stroke="#262223" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="100" cy="89" r="3.8" fill="#262223"/>
+              <ellipse cx="110" cy="97" rx="6" ry="4" fill="#f3a6b6"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="right-panel pink-bg">
+        <div class="decor-layer" id="decor-keypad"></div>
+        <h2 class="type-target" data-text="Enter a passcode"></h2>
+        <div class="dots" id="passcode-dots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="hint">Passcode: 1234</p>
+
+        <div class="keypad" id="keypad">
+          <button type="button" data-key="1">1</button>
+          <button type="button" data-key="2">2</button>
+          <button type="button" data-key="3">3</button>
+          <button type="button" data-key="4">4</button>
+          <button type="button" data-key="5">5</button>
+          <button type="button" data-key="6">6</button>
+          <button type="button" data-key="7">7</button>
+          <button type="button" data-key="8">8</button>
+          <button type="button" data-key="9">9</button>
+          <button type="button" data-key="clear">*</button>
+          <button type="button" data-key="0">0</button>
+          <button type="button" data-key="del">#</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Wrong Passcode Screen -->
+    <section id="screen-wrong" class="screen center-screen">
+      <div class="decor-layer" id="decor-wrong"></div>
+      <h1 class="title-red type-target" data-text="WRONG PASSCODE"></h1>
+      <svg class="bears-svg bite-anim" viewBox="0 0 280 205">
+        <ellipse cx="154" cy="148" rx="46" ry="38" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <ellipse cx="154" cy="104" rx="48" ry="39" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <circle cx="124" cy="70" r="16" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <circle cx="184" cy="70" r="16" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <ellipse cx="132" cy="184" rx="16" ry="10" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+        <ellipse cx="176" cy="184" rx="16" ry="10" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+        <circle cx="176" cy="102" r="3.8" fill="#262223"/>
+        <g class="milk-biter">
+          <ellipse cx="114" cy="154" rx="34" ry="28" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+          <ellipse cx="120" cy="96" rx="41" ry="35" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+          <path d="M132 118 L158 104 L144 132 Z" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+          <circle cx="128" cy="90" r="3.8" fill="#262223"/>
+        </g>
+      </svg>
+      <button type="button" class="btn-orange" onclick="goToScreen('screen-passcode')">TRY AGAIN</button>
+    </section>
+
+    <!-- 3. Special Prompt Screen -->
+    <section id="screen-prompt" class="screen center-screen">
+      <div class="decor-layer" id="decor-prompt"></div>
+      <h1 class="title-red type-target" data-text="I made something special for u do u wanna see it? "></h1>
+      <svg class="bears-svg gift-anim" viewBox="0 0 300 205">
+        <!-- Mocha with party hat & arms -->
+        <polygon points="218,16 196,58 240,58" fill="#4cc9f0" stroke="#262223" stroke-width="3.5"/>
+        <ellipse cx="218" cy="138" rx="36" ry="42" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <circle cx="218" cy="84" r="34" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <ellipse cx="202" cy="182" rx="14" ry="10" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+        <ellipse cx="234" cy="182" rx="14" ry="10" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+        <path d="M188 134 Q174 148 184 162" fill="none" stroke="#d89b28" stroke-width="14" stroke-linecap="round"/>
+        <path d="M188 134 Q174 148 184 162" fill="none" stroke="#262223" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="208" cy="82" r="3.5" fill="#262223"/>
+        <!-- Milk -->
+        <ellipse cx="92" cy="138" rx="36" ry="42" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+        <circle cx="92" cy="84" r="34" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+        <ellipse cx="76" cy="182" rx="14" ry="10" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+        <ellipse cx="108" cy="182" rx="14" ry="10" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+        <path d="M122 134 Q138 148 126 162" fill="none" stroke="#f4f8fa" stroke-width="14" stroke-linecap="round"/>
+        <path d="M122 134 Q138 148 126 162" fill="none" stroke="#262223" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="104" cy="82" r="3.5" fill="#262223"/>
+        <!-- Gift Box -->
+        <g class="gift-box-svg">
+          <rect x="122" y="120" width="66" height="58" rx="6" fill="#52b788" stroke="#262223" stroke-width="4"/>
+          <rect x="116" y="108" width="78" height="18" rx="5" fill="#74c69d" stroke="#262223" stroke-width="4"/>
+          <line x1="155" y1="108" x2="155" y2="178" stroke="#ffd166" stroke-width="7"/>
+        </g>
+      </svg>
+      <div class="btn-row">
+        <button type="button" class="btn-orange" onclick="goToScreen('screen-anniversary')">YES</button>
+        <button type="button" class="btn-dark" onclick="goToScreen('screen-no')">NO</button>
+      </div>
+    </section>
+
+    <!-- 3b. NO Screen -->
+    <section id="screen-no" class="screen center-screen">
+      <div class="decor-layer" id="decor-no"></div>
+      <h1 class="title-red type-target" data-text="Why did u click no?"></h1>
+      <svg class="bears-svg poke-anim" viewBox="0 0 300 200">
+        <ellipse cx="198" cy="134" rx="38" ry="42" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <circle cx="198" cy="82" r="34" fill="#d89b28" stroke="#262223" stroke-width="4"/>
+        <ellipse cx="182" cy="178" rx="14" ry="10" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+        <ellipse cx="214" cy="178" rx="14" ry="10" fill="#d89b28" stroke="#262223" stroke-width="3.5"/>
+        <path d="M232 62 Q245 78 232 90 Q219 78 232 62 Z" fill="#48cae4"/>
+        <g class="milk-poker">
+          <ellipse cx="96" cy="136" rx="38" ry="42" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+          <circle cx="104" cy="84" r="34" fill="#f4f8fa" stroke="#262223" stroke-width="4"/>
+          <ellipse cx="82" cy="180" rx="14" ry="10" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+          <ellipse cx="116" cy="180" rx="14" ry="10" fill="#f4f8fa" stroke="#262223" stroke-width="3.5"/>
+          <path d="M138 106 L172 102" stroke="#f4f8fa" stroke-width="15" stroke-linecap="round"/>
+          <path d="M138 106 L172 102" stroke="#262223" stroke-width="3.8" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <button type="button" class="btn-orange" onclick="goToScreen('screen-prompt')">TRY AGAIN</button>
+    </section>
+
+    <!-- 4. Happy NEW YEAR Screen -->
+    <section id="screen-anniversary" class="screen center-screen">
+      <div class="decor-layer" id="decor-anniv"></div>
+      <h1 class="title-red type-target" data-text="HAPPY NEW YEAR MY LOVE"></h1>
+      <div class="heartbeat-wrap" aria-label="Heartbeat">
+  <svg class="heartbeat-svg" viewBox="0 0 220 200">
+    <path
+      class="heartbeat-path"
+      d="M110 182 C110 182 22 124 22 66 C22 34 46 14 74 14 C92 14 104 24 110 38 C116 24 128 14 146 14 C174 14 198 34 198 66 C198 124 110 182 110 182 Z"
+    />
+  </svg>
+</div>
+      <h2 class="title-red type-target" data-text="I LOVE YOU"></h2>
+      <div class="corner-mini left">🧸💞</div>
+      <div class="corner-mini right">💞🐻‍❄️</div>
+      <button type="button" class="next-arrow" aria-label="Next" onclick="goToScreen('screen-wish')">›</button>
+    </section>
+
+    <!-- 5. Wish Card Screen -->
+    <section id="screen-wish" class="screen center-screen">
+      <div class="decor-layer" id="decor-wish"></div>
+      <div class="wish-card">
+        <h2 class="type-target" data-text="MY WISHS FOR U"></h2>
+        <p class="type-target slow" data-text="Happy new year, my love! May Allah bless you with happiness, peace and success. You are my comfort person and my favorite part of every day. I want to spend my whole life with you."></p>
+        <p class="sign type-target" data-text="Forever yours 💖"></p>
+      </div>
+      <button type="button" class="next-arrow" aria-label="Next" onclick="goToScreen('screen-hug')">›</button>
+
+      <button type="button" class="next-arrow" aria-label="Next" onclick="goToScreen('screen-proposal')">›</button>
+    </section>
+
+    
+
+
+
+
+    <!-- 7. Heart Collage Proposal Screen -->
+    <section id="screen-proposal" class="screen center-screen proposal-bg">
+      <div class="decor-layer" id="decor-proposal"></div>
+      <svg viewBox="0 0 500 110" class="curved-title">
+        <path id="curve" d="M 50,95 Q 250,15 450,95" fill="transparent" />
+        <text>
+          <textPath href="#curve" startOffset="50%" text-anchor="middle" class="curved-text">
+            Will you be mine?
+          </textPath>
+        </text>
+      </svg>
+
+      <div class="heart-collage-wrap">
+        <svg class="swirl" viewBox="0 0 120 60" fill="none">
+          <path d="M0 30 Q 25 5, 50 30 T 100 30" stroke="#7f8fa6" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+
+        <div class="hearts-cluster">
+          <div class="heart-frame heart-main">
+            <img src="img/img 1.jpeg"  />
+          </div>
+          <div class="heart-frame heart-left">
+            <img src="img/img 2.jpeg" />
+          </div>
+          <div class="heart-frame heart-right">
+            <img src="img/img 3.jpeg" />
+          </div>
+        </div>
+
+        <svg class="swirl" viewBox="0 0 120 60" fill="none">
+          <path d="M20 30 Q 45 5, 70 30 T 120 30" stroke="#7f8fa6" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <button type="button" class="btn-orange" id="final-yes-btn">YES, FOREVER 💖</button>
+      <p id="final-msg" class="final-msg"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
