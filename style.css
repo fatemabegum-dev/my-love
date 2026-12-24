@@ -205,7 +205,7 @@ body {
 }
 
 .heart-left{
-  left:-38px;
+  left:-22px;
   bottom:10px;
   z-index:3;
   transform:scale(0.48) rotate(-8deg);
