@@ -202,6 +202,13 @@ body {
     transform: scale(0.48) rotate(10deg);
 }
 
+.heart-left{
+  left:-22px;
+  bottom:10px;
+  z-index:3;
+  transform:scale(0.48) rotate(-8deg);
+}
+
 
 .heartbeat-svg {
   width: 100%;
